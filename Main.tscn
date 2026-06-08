@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bcfpeyvx4bp2c"]
+
+[ext_resource type="PackedScene" uid="uid://cy08enluglmr1" path="res://player.tscn" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://wdmyah51p2tm" path="res://static_body_3d.tscn" id="2_r0du0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cm0pq"]
+albedo_color = Color(0.5137255, 0.5372549, 0.11372549, 1)
+
+[node name="Node3D" type="Node3D" unique_id=854577038]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1112206695]
+transform = Transform3D(14.582402, 0, 0, 0, -0.100000024, 0, 0, 0, 13.275001, 0, 0, 0)
+use_collision = true
+material = SubResource("StandardMaterial3D_cm0pq")
+
+[node name="player" parent="." unique_id=1242070414 instance=ExtResource("1_uu6xs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6567949, 0)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=301527027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.95481277, 1.8203838)
+use_collision = true
+size = Vector3(1, 1.953125, 1)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=7786671]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=426594849]
+transform = Transform3D(1, 0, 0, 0, -0.0004886826, 0.9999999, 0, -0.9999999, -0.0004886826, 0, 4.3366747, 0)
+
+[node name="StaticBody3D2" parent="." unique_id=1186565256 instance=ExtResource("2_r0du0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7139554, 0, 5.286525)
+
+[node name="StaticBody3D" parent="." unique_id=1167288407 instance=ExtResource("2_r0du0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2437897, 0.21321547, -1.4959583)
+
+[node name="StaticBody3D3" parent="." unique_id=704186094 instance=ExtResource("2_r0du0")]
+
+[node name="StaticBody3D4" parent="." unique_id=2079414392 instance=ExtResource("2_r0du0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6687093, 7.489236, 7.220952)
